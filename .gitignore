@@ -1,0 +1,36 @@
+# Private inputs, generated pages (which embed records) and model responses
+inputs/
+reserve/
+outputs/
+output/
+docs/
+*.csv
+*.jsonl
+*.log
+*.zip
+*.docx
+*.pdf
+!/Backtest_Report.pdf
+*.xlsx
+*.sqlite*
+*.db
+/Dumroo/AGENTS.md
+/Dumroo/HANDOFF.md
+/Dumroo/README.md
+
+# Local secrets and development files
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials*.json
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+# Preserve the exact bytes used by submission/freeze.json across platforms.
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=crlf
+outputs/**/summary.json text eol=crlf
+outputs/**/*.md text eol=crlf
+outputs/**/*.svg text eol=crlf
+submission/freeze.json text eol=crlf

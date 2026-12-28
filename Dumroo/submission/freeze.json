@@ -1,0 +1,26 @@
+{
+  "purpose": "Frozen development strategy before 2026 reserve",
+  "files": {
+    "AGENTS.md": "4d0130189f75c7fae126e1c151ebef1beb56cad614c5144f098d04dc67699bb9",
+    "HANDOFF.md": "c9fd90fa88c6b9713d83756013e2cb94dc428cea590d4d3425e2163619821013",
+    "README.md": "4b0dc60e7db5bd28bcbca3e8f685652f0113adcae12411a33de228095ad372e2",
+    "settings.json": "26267f37125352aee928c0819f4c97948746a621c70f72cf194abbf361894035",
+    "factors.py": "139aec1aeb2af21a45ab91b6e33ad5b0e925d96c19c30d92879c82b90c8a0175",
+    "demo.py": "51d652293f52756817af525a375e07e87c5e8aabad99ba163db69b14c1debf0a",
+    "backtest.py": "1ca9785b7e7fccf79f5c1f75fe00715d502f184959867737a7783b9ab6dc770b",
+    "ai.py": "c2b62c5ab1773d20df6969a514b35ce5b3ed71ed34213a8d86faee30552066d9",
+    "final_eval.py": "25295b3f30c9122862c4ace31fbb142141fc09f8f9ef04ac86cf8221f1a91ca2",
+    "freeze.py": "c9034495abaa1deea5344fb23e4e748d29ef3ac5d7c231ef92ff17746b5ff18f",
+    "tests/test_project.py": "dec1e1ffde498a03b6451fabf78ee65dc9e6a26eca0f94042e32e220eb98d016",
+    "prompts/news_score.md": "7de8cda4d9e8951721322e4361b0d427a6eba4f2259711d1902256d2679156df",
+    "prompts/weekly_review.md": "26650cb3fc8707564817f69619ec2b40cd3c6782eae9bcd6dcab724a604d0201",
+    "outputs/AMZN/development/summary.json": "60febf9c1f5d5aa18f7b8aed193c688955621a632c17e1d63a72629c1a6a1883",
+    "outputs/AMZN/development/ablations.csv": "16886b0a28adbd0b25f72f027e28c8787aae604be0ee0c2d2cc21c7f99eba5c4",
+    "inputs/prices.csv": "5aaf97cb07919d72190524920485690a5d0394400ba6aa551165678ae3f1db69",
+    "inputs/fed.csv": "73641fd2b50bbaebb8446b942288a6d951c61fc3b285aa2042363d6ed00564e2",
+    "inputs/annotations.csv": "5187d25a1dcccf0330bf70c20b1ce02c59fa070e11d348578cd3bd047350447d",
+    "inputs/quarterly.csv": "ff802059670d0c58a3d2718490056205ba6d04cdf24cb2e5f20c971f5c1d5c10",
+    "inputs/satisfaction.csv": "2b4f43208c248396a26a64645903c9b2933df1ee4199170c21a9c52db666ca8e",
+    "inputs/price_sources.csv": "d9782b627f011cec10619fb264e330f2373626166bee338bcfdfb45f79cc8bb5"
+  }
+}

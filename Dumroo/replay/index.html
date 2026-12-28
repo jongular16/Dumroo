@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>Dumroo · AMZN decision replay</title>
+<style>/*STYLES*/
+/*DESIGN_CSS*/</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="brand"><svg viewBox="0 0 34 34" width="33" height="33" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#5548eb"/><path d="M7 24l5-12h4l-5 12zm7 0L21 7h4l-7 17zm7 0 4-10h4l-4 10z" fill="white"/></svg>Dumroo<span>Decision replay</span></div>
+  <div class="tools"><span class="sim"><i></i>Simulation</span>
+  <button id="showDesign" aria-pressed="false" aria-controls="design" title="Toggle the strategy and AI log (D)">Design &amp; AI</button>
+  <select id="run" aria-label="Simulation dataset"></select>
+  <button id="full" title="Toggle fullscreen (F)" aria-label="Toggle fullscreen" data-icon="full"></button></div>
+</div></header>
+<main class="wrap">
+  <div class="title">
+    <div class="instrument"><div class="amazon" aria-hidden="true">a<svg viewBox="0 0 32 10"><path d="M2 2Q15 12 29 2M24 2l5-.5-1 4" stroke="#ffae3d" stroke-width="2.3" fill="none" stroke-linecap="round"/></svg></div>
+    <div><h1>AMZN <span>Amazon.com, Inc.</span></h1><small>NASDAQ &nbsp; / &nbsp; USD &nbsp; / &nbsp; Daily</small></div></div>
+    <div class="calendar"><h2 id="date"></h2><small id="session"></small></div>
+  </div>
+  <section class="grid">
+    <div class="panel market">
+      <div class="metrics">
+       <div>Portfolio value<strong id="equity"></strong></div><div>Total return<strong id="ret"></strong></div>
+       <div>Cash<strong id="cash"></strong></div><div>Shares<strong id="shares"></strong></div><div>Drawdown<strong id="dd"></strong></div>
+      </div>
+      <div class="plotbar"><div><b id="quote"></b><span id="move"></span></div>
+        <div class="switch"><button id="stock" class="on">AMZN</button><button id="portfolio">Portfolio</button></div>
+        <select id="range" aria-label="Chart range"><option value="21">1M</option><option value="63" selected>3M</option><option value="126">6M</option><option value="0">All</option></select>
+      </div>
+      <div id="plot"><svg id="graph" role="img" aria-label="Historical closing values through selected date"></svg><div id="tip" hidden></div></div>
+      <div class="legend"><span><i class="dot buy"></i>Buy</span><span><i class="dot add"></i>Add</span><span><i class="dot sell"></i>Sell</span><small id="open"></small></div>
+    </div>
+    <div class="panel analysis">
+      <div id="signal">
+        <div class="eyebrow">Closing decision <span id="status"></span></div>
+        <div class="action"><span id="symbol"></span><strong id="action"></strong></div>
+        <p id="reason"></p>
+      </div>
+      <div class="factorTitle"><h3>Five factors</h3><button class="subtle" id="rules">View rules <span data-icon="arrow"></span></button></div>
+      <div id="factors"></div>
+    </div>
+    <div class="panel activity">
+      <div class="sectionTitle"><h3>Trade activity</h3><span id="liveAction"></span><button class="subtle" id="history">All fills <span id="count"></span> <span data-icon="arrow"></span></button></div>
+      <div id="tape"></div>
+    </div>
+    <div class="panel review">
+      <div class="sectionTitle"><h3><span data-icon="spark"></span>Weekly review</h3><button id="more" class="subtle">Details <span data-icon="arrow"></span></button></div>
+      <div id="week"></div>
+    </div>
+    <!--DESIGN-->
+  </section>
+</main>
+<footer><div class="wrap controls">
+  <div class="buttons">
+    <button id="restart" title="Restart at day one (Home)" aria-label="Restart at day one" data-icon="reset"></button>
+    <button id="prev" title="Previous session (left arrow)" aria-label="Previous session" data-icon="prev"></button>
+    <button id="play" aria-label="Play" title="Play or pause (Space)" data-icon="play"></button>
+    <button id="next" title="Next session (right arrow)" aria-label="Next session" data-icon="next"></button>
+  </div>
+  <div class="track"><input type="range" min="0" value="0" id="seek" aria-label="Trading day"><div class="ends"><span id="start"></span><b id="time"></b><span id="end"></span></div></div>
+  <select id="speed" aria-label="Playback speed" title="1× is one trading day per second">
+    <option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="5">5×</option><option value="10">10×</option>
+  </select>
+  <button id="jump" title="Jump to the next buy, add or sell signal (T)">Next trade <span data-icon="skip"></span></button>
+</div></footer>
+<dialog id="details"><div class="sectionTitle"><h2 id="modalTitle"></h2><button id="close" aria-label="Close" data-icon="close"></button></div><div id="body"></div></dialog>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>/*PLAYER*/</script>
+</body></html>

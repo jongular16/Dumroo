@@ -1,0 +1,15 @@
+{
+  "start": "2023-01-01", "z_days": 60, "trend_days": 200,
+  "execution_quarters": 4, "acsi_max_days": 400, "execution_max_days": 150,
+  "text_weight": 0.5, "reaction_sessions": 5, "flat_return": 0.01,
+  "example": {
+    "min_acsi": 80, "min_execution": 75, "min_quarters": 3,
+    "dip_z": -2, "news_floor": 0.5, "weak_market_days": 5,
+    "initial_cash": 10000, "first_entry_fraction": 0.2,
+    "add_fraction": 0.1, "max_entry_exposure": 0.30,
+    "per_side_cost_bps": 10, "review_up_pct": 4, "review_down_pct": -5,
+    "monthly_profit_target_pct": 2, "monthly_loss_limit_pct": 4,
+    "per_trade_stop_pct": 8, "max_portfolio_drawdown_pct": 12,
+    "risk_budget_fraction": 0.02
+  }
+}

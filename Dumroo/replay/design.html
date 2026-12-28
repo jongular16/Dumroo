@@ -1,0 +1,57 @@
+<article id="design" class="panel" aria-label="Strategy design and AI log" hidden>
+  <div class="designTools">
+    <h3>Strategy &amp; AI log</h3>
+    <button id="printDesign" title="Print all sections on one page">Print / PDF</button>
+    <button id="hideDesign" aria-label="Close strategy" data-icon="close"></button>
+  </div>
+  <nav id="chapters" aria-label="Presentation sections">
+    <button aria-controls="idea" aria-pressed="true">1 &nbsp; Idea</button>
+    <button aria-controls="limits" aria-pressed="false">2 &nbsp; Risk</button>
+    <button aria-controls="lessons" aria-pressed="false">3 &nbsp; Data &amp; AI</button>
+  </nav>
+  <div class="paper">
+    <div class="paperhead"><b>Dumroo.ai &nbsp; / &nbsp; Hackathon 2026</b><span>Problem 1 &nbsp; · &nbsp; U.S. equities &nbsp; / &nbsp; AMZN</span></div>
+    <section id="idea" class="chapter active">
+      <h2>Protect the portfolio first</h2>
+      <p class="intro">I put portfolio resilience ahead of short-term profit. When Amazon falls, I ask whether the business still earns my confidence and how much cash I can afford to risk.</p>
+      <blockquote>“We are loyal to sustainability first, then profitability second.”
+        <cite>— Me</cite>
+      </blockquote>
+      <div class="checks">
+        <div><h4>Inside the company</h4>
+          <p>I require customer satisfaction of at least 80 on the ACSI index. Revenue must meet a rising guidance midpoint in at least 75% of the last three or four comparable quarters.</p>
+        </div>
+        <div><h4>Outside the company</h4>
+          <p>I buy when Amazon’s return gap versus SPY falls at least one standard deviation below its 60-day mean. SPY must hold its 200-day average. A Fed score below 0.50 blocks buying.</p>
+        </div>
+      </div>
+      <p class="case"><b>April 5, 2023</b> &nbsp; Amazon fell 2.74% and SPY fell 0.26%. SPY was still 4.46% above trend. With ACSI at 84, execution at 75% and relative Z at −1.47, the engine added four shares at the next open.</p>
+    </section>
+    <section id="limits" class="chapter">
+      <h2>How much am I willing to risk?</h2>
+      <div class="targets">
+        <div><b>2%</b>Monthly target</div><div><b>11%</b>Annual goal</div>
+        <div><b>20%</b>Outer trade limit</div><div><b>50%</b>Outer portfolio limit</div>
+      </div>
+      <p>Buying pauses while monthly gains reach or exceed 2%. I judge the 11% annual goal separately. The 20% and 50% figures describe the most I am willing to lose.</p>
+      <p><b>Earlier exits.</b> An 8% holding loss, 4% monthly loss or 12% portfolio drawdown triggers a sale. A weak company score or five closes below trend can also trigger a sale. Losses can grow before the next open.</p>
+      <p><b>One addition.</b> I allow up to 20% of equity initially and 10% more on a qualifying dip. The risk budget caps exposure at purchase near 25%. Each fill costs 0.10%.</p>
+      <p class="case"><b>2023–25 development · Z ≤ −1</b><br>The strategy earned 5.81% annualized. Seven of 36 months finished up at least 2%. Maximum drawdown was 5.93% versus 30.79% for holding Amazon. Keeping cash limited both gains and losses.</p>
+    </section>
+    <section id="lessons" class="chapter">
+      <h2>What I left out and why</h2>
+      <div class="checks">
+        <div><h4>Data limits</h4>
+          <p>I tested one stock, annual surveys and 24 Fed statements. Removing either news or financial execution alone changed no decisions in the development sample.</p>
+        </div>
+        <div><h4>Margin of safety</h4>
+          <p>My valuation model blocked all 752 trading days. Heavy reinvestment can depress cash flow, so I removed the screen. Fair value remains uncertain.</p>
+        </div>
+      </div>
+      <h4>How I used AI</h4>
+      <p>AI challenged my factors, improved code and tests, and scored Fed releases retrospectively. It sometimes used invented survival rates to challenge my ideas. I replaced those assumptions with tests on historical data.</p>
+      <p>I rejected a team execution score because I lacked comparable launch deadlines. I kept the revenue test. Weekly AI adjustments apply only to future development sessions. The frozen 2026 test used Z ≤ −2 and fixed rules.</p>
+    </section>
+    <div class="paperfoot">Historical simulation &nbsp; / &nbsp; Design and AI log <span>AMZN &nbsp; · &nbsp; 01 / 01</span></div>
+  </div>
+</article>
